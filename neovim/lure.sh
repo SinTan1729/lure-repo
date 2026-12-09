@@ -1,5 +1,5 @@
 name='neovim'
-version=0.12.7
+version=0.13.0
 release=1
 desc='Fork of Vim aiming to improve user experience, plugins, and GUIs'
 homepage='https://neovim.io'
@@ -11,9 +11,9 @@ provides=('neovim')
 conflicts=('neovim')
 
 sources_amd64=("https://github.com/${git_repo}/releases/latest/download/nvim-linux-x86_64.tar.gz")
-checksums_amd64=('bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12')
+checksums_amd64=('c5729f72f4e1928b5a986237f6b9e0751471724734389c3d6110dab857a805a0')
 sources_arm64=("https://github.com/${git_repo}/releases/latest/download/nvim-linux-arm64.tar.gz")
-checksums_arm64=('30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb')
+checksums_arm64=('2b7008f7f7dbf794b5d9e9a21422d629b4e46df98954b67eca1e0700c21f98b8')
 
 package() {
     case $ARCH in

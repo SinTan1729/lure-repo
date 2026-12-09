@@ -33,6 +33,6 @@ package() {
     RED='\033[0;31m'
     NC='\033[0m'
     echo -e "${RED}!!! IMPORTANT !!!"
-    echo "Please add 'no_self_update = true' to your 'topgrade.toml' file to disable self updates."
+    echo "Please add 'self_update' to disable list in 'topgrade.toml' file to disable self updates."
     echo -e "It won't work with this installation.${NC}"
 }

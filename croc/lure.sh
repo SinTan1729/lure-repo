@@ -1,5 +1,5 @@
 name='croc'
-version=11.7.3
+version=11.7.4
 release=1
 desc='Easily and securely send things from one computer to another'
 homepage='https://github.com/schollz/croc'
@@ -16,7 +16,7 @@ sources_amd64=(
     "https://raw.githubusercontent.com/${git_repo}/main/src/install/zsh_autocomplete"
 )
 checksums_amd64=(
-    '30a29f2f6df866cbb8a89a3d9dd771b61d322b72ff6e92793f596eb8ca06fc3c'
+    '087d794d48d69056a7e9e7103fa1e3fcb14a49380ba9a8825d5a68ed0bde5230'
     'a3943808e7f9a26f4a94a2484797c00a6e2e9ede059e5b5f1619d3552f7a5a53'
     '7e703ee4a84621ea60aaccac4fc3dda909cb245ea8da6c8ee380acac80ea100b'
 )
@@ -26,7 +26,7 @@ sources_arm64=(
     "https://raw.githubusercontent.com/${git_repo}/main/src/install/zsh_autocomplete"
 )
 checksums_arm64=(
-    '61d65a4066710ce5c5882ca389758ebbe1b5aac4c7faf1d9f9c115f788ab90d1'
+    '822ceb691a3563f82506f7ad62875687d3d1feb786abff26e09d74fda72cd421'
     'a3943808e7f9a26f4a94a2484797c00a6e2e9ede059e5b5f1619d3552f7a5a53'
     '7e703ee4a84621ea60aaccac4fc3dda909cb245ea8da6c8ee380acac80ea100b'
 )

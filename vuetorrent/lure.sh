@@ -1,5 +1,5 @@
 name='vuetorrent'
-version=2.38.0
+version=2.39.0
 release=1
 desc='The sleekest looking WEBUI for qBittorrent made with Vuejs!'
 homepage='https://github.com/WDaan/VueTorrent'
@@ -11,7 +11,7 @@ conflicts=('vuetorrent')
 git_repo='WDaan/VueTorrent'
 
 sources_amd64=("https://github.com/${git_repo}/releases/latest/download/${name}.zip")
-checksums_amd64=('1582c4e671775dc1a99c14d84b83d04792f10a06a79708df588cdf736bcc9729')
+checksums_amd64=('56467ba6a88c9a5e48ebdfc97e6d6c4ffd93cf9d17961faaa1b323db00d20994')
 
 package() {
     # Unzip and install

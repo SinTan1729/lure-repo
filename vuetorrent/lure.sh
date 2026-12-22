@@ -10,7 +10,7 @@ provides=('vuetorrent')
 conflicts=('vuetorrent')
 git_repo='WDaan/VueTorrent'
 
-sources=("https://github.com/${git_repo}/releases/latest/download/${name}.zip")
+sources=("https://github.com/${git_repo}/releases/download/v${version}/${name}.zip")
 checksums=('c02231f65d0a6bbdb1b3860abf053443a29e571ba4280977b21ca24ec27e57ab')
 
 package() {

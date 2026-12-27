@@ -1,5 +1,5 @@
 name='fzf'
-version=0.76.0
+version=0.77.0
 release=1
 desc='A command-line fuzzy finder'
 homepage='https://github.com/junegunn/fzf'
@@ -20,13 +20,13 @@ sources_amd64=(
     "https://raw.githubusercontent.com/${git_repo}/v${version}/shell/key-bindings.fish"
 )
 checksums_amd64=(
-    '7eb7b8db41cd3d996979cc816e79221613aa841ab895943b4156fca44177d4a5'
-    '622950385b26a28b779cab9e2891b689a79de50d441f5959b92a104935b656ae'
+    '20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831'
+    'e4c1775f446d5fd3b62623e83543a0a813497108f42abba5d051c25f9c8ee195'
     'ce0ba5acc4c6bf5b349349731ffd6e755fb403e08d30566daa75542f0d0c08b5'
-    '70be6f055b5a8577e8864ef58c18cd281b38c5c276f722a2f9158e152e3c2358'
-    '5195d64949263c62cfe88d7dbfe4cfa3183380533a41d226acbe243108b0119f'
+    '7fb494f3e08cdd0631b2d2ddad2a679bb660eb472db4c599f2a45e519b1c3a0b'
+    'f409c3955555fa5a5e91e51977b72d811f0efda04b3a253a7bfde404429320b0'
     '88e9e813a62e737ee1dc0bb638c171301bb1bc03edc363346fb7026b94280e50'
-    '8dce44db3393a7911e59e9ceb0c7d868d12dbec43c69c1994bce1bb916ce28c3'
+    '961675f1043b31c8f0195e6375c2f9a51378196e86700b6263cf5f73f78684e7'
 )
 sources_arm64=(
     "https://github.com/${git_repo}/releases/latest/download/fzf-${version}-linux_${ARCH}.tar.gz"
@@ -38,13 +38,13 @@ sources_arm64=(
     "https://raw.githubusercontent.com/${git_repo}/v${version}/shell/key-bindings.fish"
 )
 checksums_arm64=(
-    '1c392676742a34bbadbfd8d8b5223836016a6da9afdc35e6785e32d57d5e85b4'
-    '622950385b26a28b779cab9e2891b689a79de50d441f5959b92a104935b656ae'
+    '9411e9793b2f01e355b01ff20e9ebf31eed485b8ff85c9fd9ce0e8ef22f52c3e'
+    'e4c1775f446d5fd3b62623e83543a0a813497108f42abba5d051c25f9c8ee195'
     'ce0ba5acc4c6bf5b349349731ffd6e755fb403e08d30566daa75542f0d0c08b5'
-    '70be6f055b5a8577e8864ef58c18cd281b38c5c276f722a2f9158e152e3c2358'
-    '5195d64949263c62cfe88d7dbfe4cfa3183380533a41d226acbe243108b0119f'
+    '7fb494f3e08cdd0631b2d2ddad2a679bb660eb472db4c599f2a45e519b1c3a0b'
+    'f409c3955555fa5a5e91e51977b72d811f0efda04b3a253a7bfde404429320b0'
     '88e9e813a62e737ee1dc0bb638c171301bb1bc03edc363346fb7026b94280e50'
-    '8dce44db3393a7911e59e9ceb0c7d868d12dbec43c69c1994bce1bb916ce28c3'
+    '961675f1043b31c8f0195e6375c2f9a51378196e86700b6263cf5f73f78684e7'
 )
 
 package() {

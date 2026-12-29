@@ -2,7 +2,7 @@ name: Update LURE Checksums
 
 on:
   schedule:
-    - cron: "32 6 * * *"
+    - cron: '32 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,8 @@ jobs:
 
       - name: Update checksums
         shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
 

@@ -15,6 +15,7 @@ import tempfile
 import time
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
+from pathlib import Path
 from urllib.parse import urlparse
 
 import requests
@@ -187,14 +188,41 @@ def read_vars():
                 checksums[arch] = values
 
 
+def get_github_token() -> str | None:
+    if token := os.environ.get('GITHUB_TOKEN', '').strip():
+        print('Using GitHub token from workflow env.')
+        return token
+
+    config_dir = Path(os.environ.get('XDG_CONFIG_HOME', '~/.config')).expanduser()
+    token_file = config_dir / 'github_token'
+
+    try:
+        token = token_file.read_text().strip()
+        if token:
+            print('Using GitHub token from config file.')
+            return token
+    except FileNotFoundError:
+        pass
+
+    return None
+
+
+github_token = get_github_token()
+
+
 def safe_get(
     ses: requests.Session,
     url: str,
     budget: RetryBudget,
 ) -> dict:
     def operation(remaining):
+        headers = {}
+        if urlparse(url).hostname == 'api.github.com' and (token := github_token):
+            headers['Authorization'] = f'Bearer {token}'
+            headers['X-GitHub-Api-Version'] = '2026-03-10'
         req = ses.get(
             url,
+            headers=headers,
             timeout=(min(3, remaining), min(10, remaining)),
         )
         req.raise_for_status()
